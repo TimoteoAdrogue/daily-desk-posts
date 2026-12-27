@@ -121,7 +121,7 @@ const POSTS=[
 const W={tt:'TikTok',ig:'Instagram',yt:'YouTube'}, K='dd-posts';
 // state: {"id.tt":[posted 0/1, last change in ms]}. The three lamp posts confirmed online on 27 Dec are the starting point.
 const START=Date.UTC(2026,11,27);
-let S={'lamp-dormir.tt':[1,START],'lamp-plafond.ig':[1,START],'lamp-allume.yt':[1,START]};
+let S={'lamp-dormir.tt':[1,START],'lamp-plafond.ig':[1,START],'lamp-allume.yt':[1,START],'lamp-steady.tt':[1,1798369813000],'lamp-steady.ig':[1,1798369873000],'lamp-steady.yt':[1,1798370016000]};
 const merge=o=>{for(const k in o||{}){const v=o[k];if(Array.isArray(v)&&(v[0]===0||v[0]===1)&&v[1]>0&&(!S[k]||v[1]>S[k][1]))S[k]=[v[0],v[1]]}};
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch{}};
 try{merge(JSON.parse(localStorage.getItem(K)))}catch{}
