@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Daily Desk posts</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23141619'/><path d='M9 17l5 5 10-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..100,400..900&display=swap">
+<style>
+:root{--bg:#f3f4f6;--ink:#141619;--soft:#5d636d;--line:#d9dce1;--on:#0b7a4b;--onink:#fff;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#121316;--ink:#f1f2f4;--soft:#a1a7b1;--line:#2d3037;--on:#3ecf8e;--onink:#06251a}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.45 "Mona Sans",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:1240px;margin:auto;padding:28px 16px 80px}
+h1,h2{font-weight:900;font-stretch:75%;text-transform:uppercase;line-height:.92;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(46px,12vw,92px)}
+h2{font-size:34px;margin:44px 0 16px}
+#count{color:var(--soft);margin:12px 0 0}
+button,a.b{font:600 15px/1 "Mona Sans",system-ui,sans-serif;color:inherit;background:none;border:0;padding:0 14px;min-height:44px;border-radius:22px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;transition:background .2s,color .2s,transform .12s,box-shadow .2s}
+button:active,a.b:active{transform:scale(.96)}
+:focus-visible{outline:3px solid var(--on);outline-offset:2px}
+nav{position:sticky;top:0;z-index:5;background:linear-gradient(var(--bg) 82%,transparent);padding:12px 0 18px;margin-top:16px}
+.row{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.row::-webkit-scrollbar{display:none}
+.row button{flex:none;color:var(--soft)}
+.row button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:40px 24px}
+article{min-width:0;display:flex;flex-direction:column;transition:opacity .25s}
+.m{position:relative;border-radius:14px;overflow:hidden;background:#000}
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip img{flex:0 0 100%;width:100%;aspect-ratio:4/5;object-fit:cover;scroll-snap-align:center;display:block}
+video{width:100%;aspect-ratio:9/16;display:block}
+.n{position:absolute;right:10px;top:10px;background:#000a;color:#fff;font-size:13px;font-weight:600;padding:3px 9px;border-radius:12px;pointer-events:none}
+h3{font-size:19px;font-weight:700;margin:12px 0 0;line-height:1.2}
+.acc{color:var(--soft);font-size:14px;margin:3px 0 0}
+.cap{margin:8px 0 0;font-size:15px;white-space:pre-line;overflow-wrap:anywhere}
+.tip{margin:8px 0 0;font-size:14px;color:var(--soft)}
+.do{display:flex;flex-wrap:wrap;gap:0 4px;margin:4px 0 0 -14px}
+.do button,.do a.b{text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--line)}
+.where{display:flex;gap:6px;margin-top:auto;padding-top:8px}
+.where button{flex:1;padding:0 6px;box-shadow:inset 0 0 0 1.5px var(--line);flex-direction:column;gap:3px;min-height:52px;border-radius:14px}
+.where button[aria-pressed=true]{background:var(--on);color:var(--onink);box-shadow:none}
+.where small{font-weight:500;font-size:12px;opacity:.85}
+.none{color:var(--soft)}
+footer{margin-top:56px;color:var(--soft);max-width:60ch}
+footer button{margin-left:-14px;color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+#say{position:fixed;left:50%;bottom:22px;transform:translate(-50%,80px);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:22px;font-weight:600;transition:transform .3s;max-width:90vw;text-align:center}
+#say.on{transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>What to post</h1>
+<p id="count" aria-live="polite"></p>
+<nav aria-label="Filters">
+<div class="row" id="fs"></div>
+<div class="row" id="fp"></div>
+</nav>
+<section><h2>Photos to swipe</h2><div class="grid" id="photos"></div><p class="none" hidden>Nothing here with these filters.</p></section>
+<section><h2>Videos</h2><div class="grid" id="videos"></div><p class="none" hidden>Nothing here with these filters.</p></section>
+<footer>
+<p>Your ticks are saved on this device. To carry them to your other device, send yourself this link and open it there.</p>
+<button id="send">Send my ticks to another device</button>
+</footer>
+</div>
+<div id="say" role="status"></div>
+<script>
+const SHOP='https://dailydesk.ch/en/products/';
+const P={ // name, page, account to post from
+ wall:['Wall light','applique-rechargeable','Daily Desk account'],
+ board:['Light board','tableau-lumineux','Daily Desk account'],
+ roses:['Rose coasters','panier-de-roses-sous-verres','Daily Desk account'],
+ lamp:['Wave lamp','lampe-vagues','Wave Lamp account']};
+const AI='Turn on the AI label when you post.';
+// Never rename an id: the ticks are saved under it.
+const POSTS=[
+ {id:'applique-avant-apres',p:'wall',n:5,t:'My wall, before and after',tip:AI,c:'same wall. one little light 🖼️ black or white? link in bio\n#walldecor #beforeandafter #cozyhome #roomdecor #homedecor'},
+ {id:'tableau-mots',p:'board',n:6,t:'Notes i leave instead of texting',tip:AI,c:'which one are you leaving tonight? 😅 link in bio\n#cozyroom #couplegifts #giftideas #roomdecor #nightlight'},
+ {id:'roses-plante',p:'roses',n:4,t:"The only plant i can't kill",tip:'Delivered in Switzerland and Germany only.',c:"no water needed 🌹 crochet roses that open into coasters. set of 2. delivered in switzerland and germany. link in bio\n#crochet #giftideas #homedecor #coasters #swisstiktok"},
+ {id:'applique-laquelle',p:'wall',n:5,t:'Which one would you pick?',tip:AI+' Answer the first comments: this one lives on replies.',c:'1, 2, 3 or 4? 👇\n#walldecor #thisorthat #homedecor #shelfdecor #cozyhome'},
+ {id:'tableau-dispute',p:'board',n:4,t:'How we argue in this house',tip:AI,c:'day 3 always wins ❤️ tag who eats your snacks. link in bio\n#couplehumor #couplegifts #cozyroom #giftideas #roomdecor'},
+ {id:'applique-locataire',p:'wall',n:4,t:'Renting? You can still do this',tip:AI,c:'sticks on, recharges, comes with a remote. link in bio\n#rentalfriendly #apartmentdecor #walldecor #firstapartment #homedecor'},
+ {id:'roses-couleur',p:'roses',n:4,t:'Pick one for your mum',tip:'Delivered in Switzerland and Germany only.',c:'red, lilac or orange? 🌹 they fold up into a little pot. delivered in switzerland and germany. link in bio\n#giftsformum #crochet #giftideas #homedecor'},
+ {id:'lampe-22h',p:'lamp',n:4,t:'My room after 10pm',tip:AI,c:'the big light is retired 🌊 link in bio\n#roomdecor #ambientlighting #cozyroom #bedroomdecor #lamp'},
+ {id:'applique',p:'wall',v:1,t:'The little light',tip:AI+' New version: if you already posted the first one, delete it. It showed the wrong lamp shape.',c:'the little light that makes any print look expensive. rechargeable, no cable on the wall, remote included. link in bio\n#walldecor #gallerywall #cozyhome #rentalfriendly #homedecor'},
+ {id:'tableau',p:'board',v:1,t:'Leave a note',tip:AI,c:"leave a note they'll see before they fall asleep 🌙 write it, light it up, wipe it, start again. link in bio\n#cozyroom #giftideas #roomdecor #couplegifts #nightlight"},
+ {id:'roses',p:'roses',v:1,t:"Wait... it's a coaster?",tip:'Delivered in Switzerland and Germany only.',c:"wait... it's a coaster? 🌹 little crochet rose pots that unfold into coasters. set of 2. delivered in switzerland and germany. dailydesk.ch\n#crochet #giftideas #homedecor"},
+ {id:'lamp-soiree',p:'lamp',v:1,t:'Sorry, i have plans',tip:AI,c:'sorry, i have plans (my bed) 🛏️\n#cozyvibes #roomdecor #introvert'},
+ {id:'lamp-cadeau',p:'lamp',v:1,t:'Send this to that person',tip:AI,c:'send this to that person 👇\n#giftideas #roomdecor #cozy'},
+ {id:'lamp-dormir',p:'lamp',v:1,t:'Too quiet without it',tip:AI,c:"it's too quiet without it 🌊 link in bio\n#roomdecor #ambientlighting #cozyroom #lamp"},
+ {id:'lamp-plafond',p:'lamp',v:1,t:'You stare at the ceiling too?',tip:AI,c:'you stare at the ceiling too? 🌙\n#bedroomdecor #nightlight #cozyroom'},
+ {id:'lamp-allume',p:'lamp',v:1,t:'With the curtains closed',tip:AI,c:'try it with the curtains closed 👀\n#roomdecor #aestheticroom #lamp'},
+ {id:'lampe-dormir',p:'lamp',v:1,t:'French: too quiet without it',tip:AI,c:"sans elle c'est trop calme 🌊 lien en bio\n#lampe #chambre #deco #ambiance #suisse"},
+ {id:'lampe-plafond',p:'lamp',v:1,t:'French: the ceiling',tip:AI,c:'tu fixes le plafond toi aussi ? 🌙\n#chambre #deco #nuit #ambiance #suisse'},
+ {id:'lampe-allume',p:'lamp',v:1,t:'French: shutters closed',tip:AI,c:'à tester volets fermés 👀\n#lampe #deco #chambreaesthetic #suisse'},
+ {id:'lampe-soiree',p:'lamp',v:1,t:'French: i have plans',tip:AI,c:"désolé, j'ai un truc (mon lit) 🛏️\n#chambre #cosy #ambiance #suisse"},
+ {id:'lampe-cadeau',p:'lamp',v:1,t:'French: the gift',tip:AI,c:'envoie-le à cette personne 👇\n#ideecadeau #chambre #deco #suisse'}
+];
+const W={tt:'TikTok',ig:'Instagram',yt:'YouTube'}, K='dd-posts';
+// state: {"id.tt":[posted 0/1, last change in ms]}. The three lamp posts confirmed online on 27 Dec are the starting point.
+const START=Date.UTC(2026,11,27);
+let S={'lamp-dormir.tt':[1,START],'lamp-plafond.ig':[1,START],'lamp-allume.yt':[1,START]};
+const merge=o=>{for(const k in o||{}){const v=o[k];if(Array.isArray(v)&&(v[0]===0||v[0]===1)&&v[1]>0&&(!S[k]||v[1]>S[k][1]))S[k]=[v[0],v[1]]}};
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch{}};
+try{merge(JSON.parse(localStorage.getItem(K)))}catch{}
+const $=s=>document.querySelector(s), on=(id,w)=>!!S[id+'.'+w]?.[0], places=x=>x.v?['tt','ig','yt']:['tt','ig'];
+let timer;function say(t){const e=$('#say');e.textContent=t;e.classList.add('on');clearTimeout(timer);timer=setTimeout(()=>e.classList.remove('on'),2600)}
+function load(){if(!location.hash.startsWith('#t='))return;try{merge(JSON.parse(atob(location.hash.slice(3))));save();say('Ticks from your other device added')}catch{say("That link is incomplete. Copy it again.")}history.replaceState(null,'',location.pathname)}
+let fs='todo',fp='all';
+const FS={todo:'To post',done:'Posted',all:'All'},FP={all:'Everything',...Object.fromEntries(Object.entries(P).map(([k,v])=>[k,v[0]]))};
+const btn=(o,cur,box,set)=>{$(box).innerHTML=Object.entries(o).map(([k,v])=>`<button data-k="${k}" aria-pressed="${k===cur}">${v}</button>`).join('');$(box).onclick=e=>{const b=e.target.closest('button');if(!b)return;set(b.dataset.k);for(const x of $(box).children)x.setAttribute('aria-pressed',x===b);show()}};
+const files=x=>x.v?[`v/${x.id}.mp4`]:Array.from({length:x.n},(_,i)=>`p/${x.id}/${i+1}.jpg`);
+for(const x of POSTS){
+ const a=document.createElement('article');a.id='x-'+x.id;const pr=P[x.p];
+ a.innerHTML=`<div class="m">${x.v?`<video controls playsinline loop preload="none" poster="v/${x.id}.jpg" src="v/${x.id}.mp4"></video>`:`<div class="strip" tabindex="0" aria-label="${x.n} photos, swipe">${files(x).map((f,i)=>`<img src="${f}" loading="lazy" width="1080" height="1350" alt="Photo ${i+1} of ${x.n}">`).join('')}</div><span class="n">1/${x.n}</span>`}</div>
+ <h3>${x.t}</h3><p class="acc">${pr[0]} · ${pr[2]}</p><p class="cap">${x.c}</p><p class="tip">${x.tip}</p>
+ <div class="do"><button data-a="copy">Copy text</button><button data-a="get">Save ${x.v?'video':x.n+' photos'}</button><a class="b" href="${SHOP+pr[1]}" target="_blank" rel="noopener">Product</a></div>
+ <div class="where">${places(x).map(w=>`<button data-w="${w}"></button>`).join('')}</div>`;
+ const st=a.querySelector('.strip');if(st)st.onscroll=()=>a.querySelector('.n').textContent=Math.round(st.scrollLeft/st.clientWidth)+1+'/'+x.n;
+ a.onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.w){const w=b.dataset.w,k=x.id+'.'+w;S[k]=[on(x.id,w)?0:1,Date.now()];save();paint(x,a);count();say(on(x.id,w)?'Posted on '+W[w]:'Not posted on '+W[w])}
+  if(b.dataset.a==='copy')navigator.clipboard.writeText(x.c).then(()=>say('Text copied'),()=>say('Copy blocked: hold the text to select it'));
+  if(b.dataset.a==='get')get(x,b)};
+ $(x.v?'#videos':'#photos').append(a);paint(x,a)
+}
+function paint(x,a){for(const b of a.querySelectorAll('[data-w]')){const w=b.dataset.w,o=on(x.id,w);b.setAttribute('aria-pressed',o);b.innerHTML=W[w]+`<small>${o?'✓ '+new Date(S[x.id+'.'+w][1]).toLocaleDateString('en-GB',{day:'numeric',month:'short'}):'not posted'}</small>`}}
+const ready={};
+async function get(x,b){ // phone: share sheet ("Save to Photos"); computer: normal download
+ const touch=matchMedia('(pointer:coarse)').matches;
+ if(touch&&navigator.canShare){
+  try{
+   if(!ready[x.id]){const old=b.textContent;b.textContent='Loading…';b.disabled=true;
+    try{ready[x.id]=await Promise.all(files(x).map(async f=>{const r=await fetch(f);if(!r.ok)throw 0;const d=await r.blob();return new File([d],x.id+'-'+f.split('/').pop(),{type:d.type})}))}finally{b.textContent=old;b.disabled=false}}
+   if(navigator.canShare({files:ready[x.id]})){await navigator.share({files:ready[x.id]});return}
+  }catch(e){if(e?.name==='AbortError')return;if(e?.name==='NotAllowedError'){say('Ready. Tap Save again.');return}say('Could not load it. Check your connection.');return}
+ }
+ for(const f of files(x)){const l=document.createElement('a');l.href=f;l.download=x.id+'-'+f.split('/').pop();document.body.append(l);l.click();l.remove();await new Promise(r=>setTimeout(r,350))}
+}
+function count(){const d=POSTS.filter(x=>places(x).some(w=>on(x.id,w))).length;$('#count').textContent=`${POSTS.length-d} not posted yet, ${d} posted somewhere.`}
+// The list only re-sorts when you change a filter, so a post never vanishes under your finger.
+function show(){for(const x of POSTS){const d=places(x).some(w=>on(x.id,w));$('#x-'+x.id).hidden=!((fp==='all'||x.p===fp)&&(fs==='all'||(fs==='done')===d))}
+ for(const g of document.querySelectorAll('.grid'))g.nextElementSibling.hidden=[...g.children].some(a=>!a.hidden);
+ for(const v of document.querySelectorAll('article[hidden] video'))v.pause()}
+btn(FS,fs,'#fs',k=>fs=k);btn(FP,fp,'#fp',k=>fp=k);
+$('#send').onclick=async()=>{const u=location.origin+location.pathname+'#t='+btoa(JSON.stringify(S));
+ if(matchMedia('(pointer:coarse)').matches&&navigator.share){try{await navigator.share({url:u})}catch{}return}
+ navigator.clipboard.writeText(u).then(()=>say('Link copied. Send it to your phone.'),()=>prompt('Copy this link',u))};
+addEventListener('hashchange',()=>{load();for(const x of POSTS)paint(x,$('#x-'+x.id));count();show()});
+load();for(const x of POSTS)paint(x,$('#x-'+x.id));count();show();
+</script>
+</body>
+</html>
