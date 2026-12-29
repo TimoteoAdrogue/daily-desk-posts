@@ -80,6 +80,9 @@ const P={ // name, page, account to post from
 const AI='Turn on the AI label when you post.';
 // Never rename an id: the ticks are saved under it.
 const POSTS=[
+ {id:'tableau-notes-v4',p:'board',v:1,t:"Say it without saying it",tip:AI,c:"what would yours say tonight? 😅 light board, 7 erasable pens included: dailydesk.ch\n#cozyroom #couplegifts #giftideas #roomdecor"},
+ {id:'roses-ferme-ouvert',p:'roses',n:4,t:"Closed or open?",tip:"Delivered in Switzerland and Germany only.",c:"a or b? 🌹 crochet rose pots that unfold into coasters, set of 2. delivered in switzerland and germany only: dailydesk.ch\n#crochet #coasters #giftideas #homedecor"},
+ {id:'tableau-vide',p:'board',n:4,t:"What would you write first?",tip:AI,c:"tell me yours 👇 clear light board, 7 erasable pens included: dailydesk.ch\n#cozyroom #giftideas #roomdecor #nightlight"},
  {id:'applique-avant-apres',p:'wall',n:5,t:'My wall, before and after',tip:AI,c:'same wall. one little light 🖼️ black or white? link in bio\n#walldecor #beforeandafter #cozyhome #roomdecor #homedecor'},
  {id:'tableau-mots',p:'board',n:5,t:'Notes i leave instead of texting',tip:AI,c:'which one are you leaving tonight? 😅 link in bio\n#cozyroom #couplegifts #giftideas #roomdecor #nightlight'},
  {id:'roses-plante',p:'roses',n:4,t:"The only plant i can't kill",tip:'Delivered in Switzerland and Germany only.',c:"no water needed 🌹 crochet roses that open into coasters. set of 2. delivered in switzerland and germany. link in bio\n#crochet #giftideas #homedecor #coasters #swisstiktok"},
@@ -133,7 +136,7 @@ const POSTS=[
 const W={tt:'TikTok',ig:'Instagram',yt:'YouTube'}, K='dd-posts';
 // state: {"id.tt":[posted 0/1, last change in ms]}. The three lamp posts confirmed online on 27 Dec are the starting point.
 const START=Date.UTC(2026,11,27);
-let S={'lamp-dormir.tt':[1,START],'lamp-plafond.ig':[1,START],'lamp-allume.yt':[1,START],'lamp-steady.tt':[1,1798369813000],'lamp-steady.ig':[1,1798369873000],'lamp-steady.yt':[1,1798370016000],'applique.ig':[1,1798383946000],'tableau-notes.ig':[1,1798405080000],'lamp-grande-lumiere.ig':[1,1798457671000],'applique-mur-v2.tt':[1,1798463757000],'roses-ouvre-v2.ig':[1,1798463760000],'roses-couleur.tt':[1,1798472160000]};
+let S={'lamp-tot-au-lit.yt':[1,1798475447064],'lamp-petit-cube.tt':[1,1798481819302],'applique-cable.tt':[1,1798490810719],'lamp-petit-cube.ig':[1,1798544091986],'lamp-dormir.tt':[1,START],'lamp-plafond.ig':[1,START],'lamp-allume.yt':[1,START],'lamp-steady.tt':[1,1798369813000],'lamp-steady.ig':[1,1798369873000],'lamp-steady.yt':[1,1798370016000],'applique.ig':[1,1798383946000],'tableau-notes.ig':[1,1798405080000],'lamp-grande-lumiere.ig':[1,1798457671000],'applique-mur-v2.tt':[1,1798463757000],'roses-ouvre-v2.ig':[1,1798463760000],'roses-couleur.tt':[1,1798472160000]};
 const merge=o=>{for(const k in o||{}){const v=o[k];if(Array.isArray(v)&&(v[0]===0||v[0]===1)&&v[1]>0&&(!S[k]||v[1]>S[k][1]))S[k]=[v[0],v[1]]}};
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch{}};
 try{merge(JSON.parse(localStorage.getItem(K)))}catch{}
