@@ -1,1 +1,595 @@
-{"run_id": "probe", "posts": []}
+{
+ "run_id": "2026-12-29-online-test",
+ "posts": [
+  {
+   "slot": "2026-12-29 21:45 tiktok",
+   "creative": "roses-ferme-ouvert",
+   "platform": "tiktok",
+   "kind": "photos",
+   "grade": null,
+   "again": false,
+   "input": {
+    "channelId": "6b310e46ff36e1dda2fb0058",
+    "schedulingType": "notification",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-29T21:45:00+01:00",
+    "text": "a or b? 🌹 crochet rose pots that unfold into coasters, set of 2. delivered in switzerland and germany only: dailydesk.ch\n#crochet #coasters #giftideas #homedecor",
+    "metadata": {
+     "tiktok": {
+      "title": "Closed or open?",
+      "isAiGenerated": true,
+      "isBrandOrganic": true
+     }
+    },
+    "assets": [
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/roses-ferme-ouvert/1.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/roses-ferme-ouvert/2.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/roses-ferme-ouvert/3.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/roses-ferme-ouvert/4.jpg"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "slot": "2026-12-30 19:15 tiktok",
+   "creative": "lampe-choix",
+   "platform": "tiktok",
+   "kind": "photos",
+   "grade": null,
+   "again": false,
+   "input": {
+    "channelId": "6b310e46ff36e1dda2fb0058",
+    "schedulingType": "notification",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-30T19:15:00+01:00",
+    "text": "a, b or c? 👇 water ripples on your walls and ceiling: dailydesk.ch/lamp\n#ambientlighting #cozyroom #bedroomdecor #lamp",
+    "metadata": {
+     "tiktok": {
+      "title": "Pick your view",
+      "isAiGenerated": true,
+      "isBrandOrganic": true
+     }
+    },
+    "assets": [
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/lampe-choix/1.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/lampe-choix/2.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/lampe-choix/3.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/lampe-choix/4.jpg"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "slot": "2026-12-31 15:15 tiktok",
+   "creative": "applique-laquelle",
+   "platform": "tiktok",
+   "kind": "photos",
+   "grade": null,
+   "again": true,
+   "input": {
+    "channelId": "6b310e46ff36e1dda2fb0058",
+    "schedulingType": "notification",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-31T15:15:00+01:00",
+    "text": "1, 2, 3 or 4? 👇 rechargeable wall light, remote included: dailydesk.ch\n#walldecor #thisorthat #homedecor #shelfdecor #cozyhome",
+    "metadata": {
+     "tiktok": {
+      "title": "Which one would you pick?",
+      "isAiGenerated": true,
+      "isBrandOrganic": true
+     }
+    },
+    "assets": [
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/applique-laquelle/1.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/applique-laquelle/2.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/applique-laquelle/3.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/applique-laquelle/4.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/applique-laquelle/5.jpg"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "slot": "2026-12-31 19:15 tiktok",
+   "creative": "lampe-2159",
+   "platform": "tiktok",
+   "kind": "photos",
+   "grade": null,
+   "again": false,
+   "input": {
+    "channelId": "6b310e46ff36e1dda2fb0058",
+    "schedulingType": "notification",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-31T19:15:00+01:00",
+    "text": "one minute later 🌊 dailydesk.ch/lamp\n#beforeandafter #roomdecor #cozyroom #ambientlighting",
+    "metadata": {
+     "tiktok": {
+      "title": "My room at 9:59pm vs 10pm",
+      "isAiGenerated": true,
+      "isBrandOrganic": true
+     }
+    },
+    "assets": [
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/lampe-2159/1.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/lampe-2159/2.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/lampe-2159/3.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/lampe-2159/4.jpg"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "slot": "2026-12-31 21:45 tiktok",
+   "creative": "roses-plante",
+   "platform": "tiktok",
+   "kind": "photos",
+   "grade": null,
+   "again": false,
+   "input": {
+    "channelId": "6b310e46ff36e1dda2fb0058",
+    "schedulingType": "notification",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-31T21:45:00+01:00",
+    "text": "no water needed 🌹 crochet roses that open into coasters. set of 2. delivered in switzerland and germany only: dailydesk.ch\n#crochet #giftideas #homedecor #coasters",
+    "metadata": {
+     "tiktok": {
+      "title": "The only plant i can't kill",
+      "isAiGenerated": true,
+      "isBrandOrganic": true
+     }
+    },
+    "assets": [
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/roses-plante/1.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/roses-plante/2.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/roses-plante/3.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/roses-plante/4.jpg"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "slot": "2027-01-01 15:15 tiktok",
+   "creative": "tableau-vide",
+   "platform": "tiktok",
+   "kind": "photos",
+   "grade": null,
+   "again": false,
+   "input": {
+    "channelId": "6b310e46ff36e1dda2fb0058",
+    "schedulingType": "notification",
+    "mode": "customScheduled",
+    "dueAt": "2027-01-01T15:15:00+01:00",
+    "text": "first note of the year: tell me yours 👇 clear light board, 7 erasable pens included: dailydesk.ch\n#cozyroom #giftideas #roomdecor #nightlight",
+    "metadata": {
+     "tiktok": {
+      "title": "What would you write first?",
+      "isAiGenerated": true,
+      "isBrandOrganic": true
+     }
+    },
+    "assets": [
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/tableau-vide/1.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/tableau-vide/2.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/tableau-vide/3.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/tableau-vide/4.jpg"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "slot": "2027-01-01 19:15 tiktok",
+   "creative": "applique-trois-choses",
+   "platform": "tiktok",
+   "kind": "photos",
+   "grade": null,
+   "again": false,
+   "input": {
+    "channelId": "6b310e46ff36e1dda2fb0058",
+    "schedulingType": "notification",
+    "mode": "customScheduled",
+    "dueAt": "2027-01-01T19:15:00+01:00",
+    "text": "which one sold you? 👇 rechargeable wall light, sticks on, remote included: dailydesk.ch\n#rentalfriendly #walldecor #cozyhome #homedecor",
+    "metadata": {
+     "tiktok": {
+      "title": "3 things this light doesn't need",
+      "isAiGenerated": true,
+      "isBrandOrganic": true
+     }
+    },
+    "assets": [
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/applique-trois-choses/1.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/applique-trois-choses/2.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/applique-trois-choses/3.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/applique-trois-choses/4.jpg"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "slot": "2026-12-31 07:30 instagram",
+   "creative": "roses-couleur",
+   "platform": "instagram",
+   "kind": "photos",
+   "grade": null,
+   "again": false,
+   "input": {
+    "channelId": "6b310bbfff36e1dda2faaf7e",
+    "schedulingType": "notification",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-31T07:30:00+01:00",
+    "text": "red, lilac or orange? 🌹 they fold up into a little pot. set of 2. delivered in switzerland and germany only: dailydesk.ch\n#giftsformum #crochet #giftideas #homedecor",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    },
+    "assets": [
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/roses-couleur/1.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/roses-couleur/2.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/roses-couleur/3.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/roses-couleur/4.jpg"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "slot": "2026-12-31 12:30 instagram",
+   "creative": "lamp-piscine-v3",
+   "platform": "instagram",
+   "kind": "reel",
+   "grade": 8.5,
+   "again": false,
+   "input": {
+    "channelId": "6b310bbfff36e1dda2faaf7e",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-31T12:30:00+01:00",
+    "text": "it moves across the walls and the ceiling 🌊 dailydesk.ch/lamp\n#roomdecor #ambientlighting #cozyroom #bedroomdecor",
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    },
+    "assets": [
+     {
+      "video": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/v/lamp-piscine-v3.mp4"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "slot": "2026-12-31 20:30 instagram",
+   "creative": "tableau-notes-v4",
+   "platform": "instagram",
+   "kind": "reel",
+   "grade": null,
+   "again": false,
+   "input": {
+    "channelId": "6b310bbfff36e1dda2faaf7e",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-31T20:30:00+01:00",
+    "text": "what would yours say tonight? 😅 light board, 7 erasable pens included: dailydesk.ch\n#cozyroom #couplegifts #giftideas #roomdecor",
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    },
+    "assets": [
+     {
+      "video": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/v/tableau-notes-v4.mp4"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "slot": "2027-01-01 07:30 instagram",
+   "creative": "applique-locataire",
+   "platform": "instagram",
+   "kind": "photos",
+   "grade": null,
+   "again": false,
+   "input": {
+    "channelId": "6b310bbfff36e1dda2faaf7e",
+    "schedulingType": "notification",
+    "mode": "customScheduled",
+    "dueAt": "2027-01-01T07:30:00+01:00",
+    "text": "sticks on, recharges, comes with a remote. wall light: dailydesk.ch\n#rentalfriendly #apartmentdecor #walldecor #firstapartment #homedecor",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    },
+    "assets": [
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/applique-locataire/1.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/applique-locataire/2.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/applique-locataire/3.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/applique-locataire/4.jpg"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "slot": "2027-01-01 12:30 instagram",
+   "creative": "roses-cache-v3",
+   "platform": "instagram",
+   "kind": "reel",
+   "grade": 8,
+   "again": false,
+   "input": {
+    "channelId": "6b310bbfff36e1dda2faaf7e",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2027-01-01T12:30:00+01:00",
+    "text": "would you have guessed? 🌹 set of 2 pots, each with its coaster. delivered in switzerland and germany only: dailydesk.ch\n#crochet #coasters #tabledecor #homedecor",
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    },
+    "assets": [
+     {
+      "video": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/v/roses-cache-v3.mp4"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "slot": "2027-01-01 20:30 instagram",
+   "creative": "tableau-parler-v2",
+   "platform": "instagram",
+   "kind": "reel",
+   "grade": 8.5,
+   "again": false,
+   "input": {
+    "channelId": "6b310bbfff36e1dda2faaf7e",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2027-01-01T20:30:00+01:00",
+    "text": "which note are you leaving tonight? 😅 light board, 7 pens included: dailydesk.ch\n#couplegifts #giftideas #cozyroom #bedroomdecor",
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    },
+    "assets": [
+     {
+      "video": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/v/tableau-parler-v2.mp4"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "slot": "2026-12-31 17:30 youtube",
+   "creative": "roses-ouvre-v2",
+   "platform": "youtube",
+   "kind": "reel",
+   "grade": null,
+   "again": false,
+   "input": {
+    "channelId": "6b310cefff36e1dda2fae464",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-31T17:30:00+01:00",
+    "text": "little crochet rose pots that unfold into coasters 🌹 set of 2. delivered in switzerland and germany only: dailydesk.ch\n#crochet #coasters #homedecor",
+    "metadata": {
+     "youtube": {
+      "type": "short",
+      "title": "Crochet rose pot that turns into a coaster",
+      "categoryId": "26",
+      "isAiGenerated": true,
+      "madeForKids": false,
+      "privacy": "public"
+     }
+    },
+    "assets": [
+     {
+      "video": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/v/roses-ouvre-v2.mp4"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "slot": "2027-01-01 17:30 youtube",
+   "creative": "tableau-notes-v4",
+   "platform": "youtube",
+   "kind": "reel",
+   "grade": null,
+   "again": false,
+   "input": {
+    "channelId": "6b310cefff36e1dda2fae464",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2027-01-01T17:30:00+01:00",
+    "text": "what would yours say tonight? light board, 7 erasable pens included: dailydesk.ch\n#roomdecor #giftideas #cozyroom",
+    "metadata": {
+     "youtube": {
+      "type": "short",
+      "title": "Light up note board for your nightstand",
+      "categoryId": "26",
+      "isAiGenerated": true,
+      "madeForKids": false,
+      "privacy": "public"
+     }
+    },
+    "assets": [
+     {
+      "video": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/v/tableau-notes-v4.mp4"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "limits": {
+  "queue_max": 10,
+  "tiktok_video_grade": 9.0,
+  "per_day": {
+   "instagram": 3,
+   "tiktok": 3,
+   "youtube": 1
+  }
+ }
+}
