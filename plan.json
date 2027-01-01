@@ -1,8 +1,96 @@
 {
- "run_id": "2026-12-29-95871",
+ "run_id": "2027-01-01-96978",
  "posts": [
   {
-   "slot": "2027-01-01 19:15 tiktok",
+   "slot": "2027-01-02 15:15 tiktok",
+   "creative": "roses-deuxieme-role",
+   "platform": "tiktok",
+   "kind": "photos",
+   "grade": null,
+   "again": false,
+   "input": {
+    "channelId": "6b310e46ff36e1dda2fb0058",
+    "schedulingType": "notification",
+    "mode": "customScheduled",
+    "dueAt": "2027-01-02T15:15:00+01:00",
+    "text": "did you guess it? 🌹 crochet rose pots that unfold into coasters, set of 2. delivered in switzerland and germany only: dailydesk.ch\n#crochet #coasters #giftideas #tabledecor #homedecor",
+    "metadata": {
+     "tiktok": {
+      "title": "This little pot has a second job",
+      "isAiGenerated": true,
+      "isBrandOrganic": true
+     }
+    },
+    "assets": [
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/roses-deuxieme-role/1.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/roses-deuxieme-role/2.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/roses-deuxieme-role/3.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/roses-deuxieme-role/4.jpg"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "slot": "2027-01-03 19:15 tiktok",
+   "creative": "roses-ferme-ouvert",
+   "platform": "tiktok",
+   "kind": "photos",
+   "grade": null,
+   "again": true,
+   "input": {
+    "channelId": "6b310e46ff36e1dda2fb0058",
+    "schedulingType": "notification",
+    "mode": "customScheduled",
+    "dueAt": "2027-01-03T19:15:00+01:00",
+    "text": "a or b? 🌹 crochet rose pots that unfold into coasters, set of 2. delivered in switzerland and germany only: dailydesk.ch\n#crochet #coasters #giftideas #homedecor",
+    "metadata": {
+     "tiktok": {
+      "title": "Closed or open?",
+      "isAiGenerated": true,
+      "isBrandOrganic": true
+     }
+    },
+    "assets": [
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/roses-ferme-ouvert/1.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/roses-ferme-ouvert/2.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/roses-ferme-ouvert/3.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/roses-ferme-ouvert/4.jpg"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "slot": "2027-01-03 21:45 tiktok",
    "creative": "lampe-trouve",
    "platform": "tiktok",
    "kind": "photos",
@@ -12,8 +100,8 @@
     "channelId": "6b310e46ff36e1dda2fb0058",
     "schedulingType": "notification",
     "mode": "customScheduled",
-    "dueAt": "2027-01-01T19:15:00+01:00",
-    "text": "how fast did you find it? 👀 it draws water ripples on the wall: dailydesk.ch/lamp\n#cozyroom #roomdecor #ambientlighting #lamp",
+    "dueAt": "2027-01-03T21:45:00+01:00",
+    "text": "how fast did you find it? 👀 dailydesk.ch/lamp\n#cozyroom #roomdecor #ambientlighting #lamp",
     "metadata": {
      "tiktok": {
       "title": "Find the lamp",
@@ -46,23 +134,52 @@
    }
   },
   {
-   "slot": "2027-01-01 21:45 tiktok",
+   "slot": "2027-01-03 20:30 instagram",
+   "creative": "lamp-plans-annules-v2",
+   "platform": "instagram",
+   "kind": "reel",
+   "grade": 7.0,
+   "again": false,
+   "input": {
+    "channelId": "6b310bbfff36e1dda2faaf7e",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2027-01-03T20:30:00+01:00",
+    "text": "staying in wins again 🌊 dailydesk.ch/lamp\n#cozyvibes #introvert #bedroomdecor #nightroutine",
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    },
+    "assets": [
+     {
+      "video": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/v/lamp-plans-annules-v2.mp4"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "slot": "2027-01-04 07:30 instagram",
    "creative": "applique-trois-choses",
-   "platform": "tiktok",
+   "platform": "instagram",
    "kind": "photos",
    "grade": null,
    "again": false,
    "input": {
-    "channelId": "6b310e46ff36e1dda2fb0058",
+    "channelId": "6b310bbfff36e1dda2faaf7e",
     "schedulingType": "notification",
     "mode": "customScheduled",
-    "dueAt": "2027-01-01T21:45:00+01:00",
+    "dueAt": "2027-01-04T07:30:00+01:00",
     "text": "which one sold you? 👇 rechargeable wall light, sticks on, remote included: dailydesk.ch\n#rentalfriendly #walldecor #cozyhome #homedecor",
     "metadata": {
-     "tiktok": {
-      "title": "3 things this light doesn't need",
-      "isAiGenerated": true,
-      "isBrandOrganic": true
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
      }
     },
     "assets": [
@@ -84,6 +201,67 @@
      {
       "image": {
        "url": "https://timoteoadrogue.github.io/daily-desk-posts/p/applique-trois-choses/4.jpg"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "slot": "2027-01-04 12:30 instagram",
+   "creative": "tableau-textos",
+   "platform": "instagram",
+   "kind": "reel",
+   "grade": 7.5,
+   "again": false,
+   "input": {
+    "channelId": "6b310bbfff36e1dda2faaf7e",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2027-01-04T12:30:00+01:00",
+    "text": "who needs this at yours? 😅 light board, 7 erasable pens included: dailydesk.ch\n#couplehumor #cozyroom #giftideas #roomdecor #homedecor",
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    },
+    "assets": [
+     {
+      "video": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/v/tableau-textos.mp4"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "slot": "2027-01-04 17:30 youtube",
+   "creative": "lamp-plans-annules-v2",
+   "platform": "youtube",
+   "kind": "reel",
+   "grade": 7.0,
+   "again": false,
+   "input": {
+    "channelId": "6b310cefff36e1dda2fae464",
+    "schedulingType": "notification",
+    "mode": "customScheduled",
+    "dueAt": "2027-01-04T17:30:00+01:00",
+    "text": "staying in wins again: slow water ripples across your walls and ceiling 🌊 dailydesk.ch/lamp\n#waterripplelamp #bedroomdecor #cozyvibes",
+    "metadata": {
+     "youtube": {
+      "type": "short",
+      "title": "When your plans get cancelled | Water ripple lamp",
+      "categoryId": "26",
+      "isAiGenerated": true,
+      "madeForKids": false,
+      "privacy": "public"
+     }
+    },
+    "assets": [
+     {
+      "video": {
+       "url": "https://timoteoadrogue.github.io/daily-desk-posts/v/lamp-plans-annules-v2.mp4"
       }
      }
     ]
